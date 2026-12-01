@@ -1,6 +1,10 @@
 {
   "name": "wifi-optimizer-streaming",
   "version": "0.15.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bassobr/Decky-Wifi-Streaming-Optimizer.git"
+  },
   "description": "WiFi optimizer for game streaming on Steam Deck and PC handhelds - fork with streaming-app auto mode",
   "type": "module",
   "scripts": {
